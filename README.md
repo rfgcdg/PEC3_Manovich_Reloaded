@@ -5,6 +5,7 @@
 ### Recurso de aprendizaje de Cultura Digital
 
 Autor: Rafael Fernández González
+
 Fecha: 15/05/2026 
 
 ## Planteamiento
